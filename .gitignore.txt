@@ -1,0 +1,7 @@
+# Bases de datos locales
+*.db
+pqr.db
+
+# Carpetas temporales de Python
+__pycache__/
+*.pyc
